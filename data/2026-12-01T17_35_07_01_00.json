@@ -1,0 +1,35 @@
+{
+  "publication_timestamp": "2026-12-01T17:35:07+01:00",
+  "tariff_name": "NetzDynamisch",
+  "prices": [
+    {
+      "start_timestamp": "2026-12-02T23:45:00+01:00",
+      "end_timestamp": "2026-12-03T00:00:00+01:00",
+      "grid": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.0803
+        }
+      ],
+      "grid_usage": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.05
+        }
+      ],
+      "electricity": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.13
+        }
+      ],
+      "integrated": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.2103
+        }
+      ],
+      "feed_in": null
+    }
+  ]
+}
